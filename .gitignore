@@ -1,0 +1,17 @@
+# IDE configuration / IDE 配置
+.idea/
+.run/
+*.iml
+
+# Build files / 构建产物
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Local credentials / 本地凭据
+.env
+.env.*
+
+# Logs / 日志
+*.log
